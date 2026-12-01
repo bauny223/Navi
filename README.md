@@ -9,8 +9,7 @@ Aplicativo web de finanças pessoais: ajuda a pessoa a organizar entradas e saí
 - Tailwind CSS 4
 
 ## Como ver a tela
-Baixe o projeto e abra o arquivo `dist/index.html` no navegador (clique duas vezes nele).
-Não precisa instalar nada.
+Acesse: [Tela de login da Navi](https://bauny223.github.io/Navi/dist/index.html)
 
 ## Como rodar
 1. Instale as dependências: `npm install`
