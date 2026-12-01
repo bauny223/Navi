@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* importar fonte do projeto */
+@import 'tailwindcss';
+
+/* as variaveis do projeto ficam aqui */
+@theme {
+--font-inter: "Inter", sans-serif;
+
+/* cores */
+--color-menta: #A8E6C4;        /* destaques e links */
+--color-menta-forte: #5CCB94;  /* checkbox marcado */
+--color-claro: #DCE4E0;        /* textos secundários */
+--color-gelo: #F4F7F5;         /* fundo do botão principal */
+--color-floresta: #13201B;     /* texto do botão principal */
+}

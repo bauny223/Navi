@@ -1,0 +1,14 @@
+# Dependências (recriadas com: npm install)
+node_modules/
+
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Senhas e chaves (para quando existirem)
+.env

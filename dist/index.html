@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Navi</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="font-inter">
+
+    <!-- imagem de fundo (paisagem) -->
+    <main class="min-h-screen flex items-center justify-center p-5 bg-[url('../img/paisagem-lago.jpg')] bg-cover bg-center">
+
+        <!-- card transparente (vidro) -->
+        <section class="w-full max-w-115 flex flex-col gap-5 p-6 sm:p-10 rounded-4xl bg-[#0E1815]/30 border border-white/20 backdrop-blur-xl shadow-2xl text-white">
+
+            <!-- 1. CABEÇALHO: ícone, marca, título e subtítulo -->
+            <div class="flex flex-col items-center gap-2.5 text-center">
+                <span class="text-[13px] font-semibold tracking-wide text-menta">Navi</span>
+                <h1 class="text-4xl sm:text-[40px] leading-[1.1] text-balance font-medium tracking-tight">Bem-vindo <span class="text-menta">de volta!</span></h1>
+                <p class="max-w-[330px] text-[15px] text-claro">Entre para acompanhar seu saldo, suas transações e suas metas.</p>
+            </div>
+
+            <!-- 2. FORMULÁRIO -->
+            <form class="flex flex-col gap-5">
+
+                <!-- campo de e-mail -->
+                <div class="flex flex-col gap-2">
+                    <label for="email" class="text-[13px] font-medium text-claro">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" autofocus required class="h-12.5 px-4 rounded-[14px] bg-white/6 border border-white/25 text-[15px] placeholder:text-white/50 focus:outline-none focus:border-menta focus:ring-4 focus:ring-menta/15 transition">
+                </div>
+                <!-- campo de senha -->
+                <div class="flex flex-col gap-2">
+                    <label for="senha" class="text-[13px] font-medium text-claro">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required class="h-12.5 px-4 rounded-[14px] bg-white/6 border border-white/25 text-[15px] placeholder:text-white/50 focus:outline-none focus:border-menta focus:ring-4 focus:ring-menta/15 transition">
+                </div>
+
+                <!-- 3. OPÇÕES: lembrar de mim + esqueceu a senha -->
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <label class="inline-flex items-center gap-2.5 text-sm cursor-pointer">
+                        <input type="checkbox" name="lembrar" class="size-4.5 accent-menta-forte cursor-pointer">
+                        Lembrar de mim
+                    </label>
+                    <a href="#" class="text-sm font-medium text-menta hover:text-menta/80 transition-colors">Esqueceu a senha?</a>
+                </div>
+
+                <!-- 4. BOTÃO PRINCIPAL -->
+                <button type="submit" class="h-12.5 rounded-full bg-gelo text-floresta font-semibold cursor-pointer hover:bg-menta transition-colors">Entrar</button>
+            </form>
+
+            <!-- 5. DIVISOR: linha · ou · linha -->
+            <div class="flex items-center gap-3.5 text-[13px] text-claro">
+                <span class="flex-1 h-px bg-white/20"></span>
+                ou
+                <span class="flex-1 h-px bg-white/20"></span>
+            </div>
+
+            <!-- 6. BOTÃO DO GOOGLE -->
+            <button type="button" class="h-12.5 flex items-center justify-center gap-2.5 rounded-full border border-white/30 bg-white/4 text-[15px] font-medium cursor-pointer hover:bg-white/10 transition-colors">
+                <span class="size-5 flex items-center justify-center rounded-full bg-white text-floresta text-xs font-bold">G</span>
+                Entrar com Google
+            </button>
+
+            <!-- 7. CADASTRO -->
+            <p class="text-center text-sm text-claro">Ainda não tem conta? <a href="#" class="font-semibold text-menta hover:text-menta/80 transition-colors">Cadastre-se</a></p>
+
+        </section>
+    </main>
+
+</body>
+</html>
